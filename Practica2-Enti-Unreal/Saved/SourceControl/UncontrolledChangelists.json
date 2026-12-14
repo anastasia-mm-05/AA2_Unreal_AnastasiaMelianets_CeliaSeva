@@ -1,0 +1,36 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Branch.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Bush_01.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Bush_02.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Bush_03.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Bush_04.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Bush_05.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Flower_01.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Flower_02.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Grass_01.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Grass_02.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Grass_03.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Grass_04.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Grass_05.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Grass_06.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Grass_07.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Grass_08.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/MI_Shrub.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Enti/Materials/M_Master_Foliage.uasset",
+				"D:/Personal Folder/Enti/Art/P2/Practica2-Enti-Unreal/Content/Light_Foliage/Materials/Master_Materials/M_Master_Foliage.uasset",
+				"D:/Projects/Unreal Projects/Practica2_Enti/Content/Light_Foliage/Maps/Demo_BuiltData.uasset",
+				"D:/Projects/Unreal Projects/Practica2_Enti/Content/Light_Foliage/Maps/Demo.umap",
+				"D:/Projects/Unreal Projects/Practica2_Enti/Content/Light_Foliage/Maps/Showcase.umap",
+				"D:/Projects/Unreal Projects/Practica2_Enti/Content/Light_Foliage/Maps/Showcase_BuiltData.uasset",
+				"D:/Projects/Unreal Projects/Practica2_Enti/Content/Enti/Maps/Demo_BuiltData.uasset",
+				"D:/Projects/Unreal Projects/Practica2_Enti/Content/Enti/Maps/Demo.umap"
+			]
+		}
+	]
+}
