@@ -6,7 +6,14 @@
       "padded_top_topics_start_index": 0,
       "taxonomy_version": 0,
       "top_topics_and_observing_domains": [  ]
+   }, {
+      "calculation_time": "13441907363099741",
+      "config_version": 0,
+      "model_version": "0",
+      "padded_top_topics_start_index": 0,
+      "taxonomy_version": 0,
+      "top_topics_and_observing_domains": [  ]
    } ],
    "hex_encoded_hmac_key": "E3801C53BA216F640BFB46A5B72358A910D08F9A292F54CAD3D7BD2EB39BDC69",
-   "next_scheduled_calculation_time": "13441882972935897"
+   "next_scheduled_calculation_time": "13442512163100861"
 }

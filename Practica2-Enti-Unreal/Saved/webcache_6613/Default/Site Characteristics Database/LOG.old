@@ -1,2 +1,5 @@
-2026/12/09-09:22:44.449 9990 Creating DB D:\Projects\Unreal Projects\Practica2_Enti\Saved\webcache_6613\Default\Site Characteristics Database since it was missing.
-2026/12/09-09:22:44.483 9990 Reusing MANIFEST D:\Projects\Unreal Projects\Practica2_Enti\Saved\webcache_6613\Default\Site Characteristics Database/MANIFEST-000001
+2026/12/16-16:09:16.290 39cc Log #3: 3 ops saved to Table #4 OK
+2026/12/16-16:09:16.297 39cc Archiving C:\Users\celia\Downloads\AA2_Unreal_AnastasiaMelianets_CeliaSeva\Practica2-Enti-Unreal\Saved\webcache_6613\Default\Site Characteristics Database/000003.log: OK
+2026/12/16-16:09:16.297 39cc Table #4: 3 entries OK
+2026/12/16-16:09:16.301 39cc Archiving C:\Users\celia\Downloads\AA2_Unreal_AnastasiaMelianets_CeliaSeva\Practica2-Enti-Unreal\Saved\webcache_6613\Default\Site Characteristics Database/MANIFEST-000001: OK
+2026/12/16-16:09:16.317 39cc **** Repaired leveldb C:\Users\celia\Downloads\AA2_Unreal_AnastasiaMelianets_CeliaSeva\Practica2-Enti-Unreal\Saved\webcache_6613\Default\Site Characteristics Database; recovered 1 files; 207 bytes. Some data may have been lost. ****
