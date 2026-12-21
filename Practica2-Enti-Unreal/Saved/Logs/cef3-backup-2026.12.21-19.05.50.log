@@ -1,0 +1,73 @@
+[5016:500:1221/200540.094:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[5016:37324:1221/200540.221:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[5016:500:1221/200540.235:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[5016:30544:1221/200544.488:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\celia\Downloads\AA2_Unreal_AnastasiaMelianets_CeliaSeva\Practica2-Enti-Unreal\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\celia\Downloads\AA2_Unreal_AnastasiaMelianets_CeliaSeva\Practica2-Enti-Unreal\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[5016:30544:1221/200544.510:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\celia\Downloads\AA2_Unreal_AnastasiaMelianets_CeliaSeva\Practica2-Enti-Unreal\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\celia\Downloads\AA2_Unreal_AnastasiaMelianets_CeliaSeva\Practica2-Enti-Unreal\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[5016:30544:1221/200544.527:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\celia\Downloads\AA2_Unreal_AnastasiaMelianets_CeliaSeva\Practica2-Enti-Unreal\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\celia\Downloads\AA2_Unreal_AnastasiaMelianets_CeliaSeva\Practica2-Enti-Unreal\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[5016:30544:1221/200544.544:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\celia\Downloads\AA2_Unreal_AnastasiaMelianets_CeliaSeva\Practica2-Enti-Unreal\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\celia\Downloads\AA2_Unreal_AnastasiaMelianets_CeliaSeva\Practica2-Enti-Unreal\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[5016:30544:1221/200544.797:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[5016:30544:1221/200544.821:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[20812:28568:1221/200544.826:ERROR:backend_impl.cc(989)] Critical error found -8
+[20812:28568:1221/200544.826:WARNING:storage_block-inl.h(138)] Failed data load.
+[20812:28568:1221/200544.826:ERROR:entry_impl.cc(1029)] No file for b2020118
+[20812:28568:1221/200544.826:WARNING:storage_block-inl.h(138)] Failed data load.
+[21476:41800:1221/200545.548:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-837D18CD136066B3BB1C479FA63D542A will be ignored
+[13576:42212:1221/200546.512:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[13576:34836:1221/200546.529:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[13576:34836:1221/200546.529:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[13576:34836:1221/200546.530:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[20812:6112:1221/200546.906:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20812:6112:1221/200546.906:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20812:6112:1221/200546.908:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20812:6112:1221/200546.908:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[20812:6112:1221/200546.908:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[20812:6112:1221/200546.908:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[20812:6112:1221/200546.908:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[20812:6112:1221/200546.908:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[20812:6112:1221/200546.908:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[13576:34836:1221/200546.908:WARNING:stun_port.cc(442)] Port[1950c00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20812:6112:1221/200546.908:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[20812:6112:1221/200546.908:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[20812:6112:1221/200546.908:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[13576:34836:1221/200546.908:WARNING:stun_port.cc(442)] Port[1952c00:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[13576:34836:1221/200546.908:WARNING:stun_port.cc(442)] Port[1953400:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[13576:34836:1221/200546.908:WARNING:stun_port.cc(442)] Port[1950c00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[13576:34836:1221/200546.908:WARNING:stun_port.cc(442)] Port[1952c00:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[13576:34836:1221/200546.908:WARNING:stun_port.cc(442)] Port[1953400:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[13576:34836:1221/200546.908:WARNING:stun_port.cc(442)] Port[1950c00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[13576:34836:1221/200546.908:WARNING:stun_port.cc(442)] Port[1952c00:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[13576:34836:1221/200546.908:WARNING:stun_port.cc(442)] Port[1953400:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[5016:30276:1221/200547.567:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[5016:500:1221/200548.321:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[5016:500:1221/200548.322:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[5016:500:1221/200548.322:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[5016:500:1221/200548.322:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[5016:30276:1221/200548.327:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[28600:27200:1221/200549.235:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[28600:29064:1221/200549.279:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[28600:29064:1221/200549.279:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[28600:29064:1221/200549.280:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[20812:6112:1221/200549.339:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20812:6112:1221/200549.339:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[20812:6112:1221/200549.339:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[20812:6112:1221/200549.339:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.cloudflare.com., errorcode: -105
+[20812:6112:1221/200549.341:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[20812:6112:1221/200549.341:WARNING:host_resolver_dns_task.cc(863)] Address list empty after RFC3484 sort
+[28600:29064:1221/200549.341:WARNING:stun_port.cc(442)] Port[205bc00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[28600:29064:1221/200549.341:WARNING:stun_port.cc(442)] Port[2580800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[28600:29064:1221/200549.341:WARNING:stun_port.cc(442)] Port[2581000:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[20812:6112:1221/200549.341:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[20812:6112:1221/200549.342:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[20812:6112:1221/200549.342:ERROR:socket_manager.cc(147)] Failed to resolve address for stun.l.google.com., errorcode: -105
+[20812:6112:1221/200549.342:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[20812:6112:1221/200549.342:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[20812:6112:1221/200549.342:ERROR:socket_manager.cc(147)] Failed to resolve address for stun1.l.google.com., errorcode: -105
+[28600:29064:1221/200549.342:WARNING:stun_port.cc(442)] Port[205bc00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[28600:29064:1221/200549.343:WARNING:stun_port.cc(442)] Port[2580800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[28600:29064:1221/200549.343:WARNING:stun_port.cc(442)] Port[2581000:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[28600:29064:1221/200549.343:WARNING:stun_port.cc(442)] Port[205bc00:0:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[28600:29064:1221/200549.343:WARNING:stun_port.cc(442)] Port[2580800:1:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[28600:29064:1221/200549.343:WARNING:stun_port.cc(442)] Port[2581000:2:1:0:host:Net[any:0:0:0:x:x:x:x:x/0:Wildcard:id=0]]: StunPort: stun host lookup received error -1
+[5016:42284:1221/200550.153:ERROR:sandbox_directory_database.cc(915)] SandboxDirectoryDatabase failed at: Init@storage\browser\file_system\sandbox_directory_database.cc:715 with error: IO error: C:\Users\celia\Downloads\AA2_Unreal_AnastasiaMelianets_CeliaSeva\Practica2-Enti-Unreal\Saved\webcache_6613\Default\WebStorage\1\FileSystem\t\Paths/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[5016:42284:1221/200550.153:WARNING:sandbox_directory_database.cc(727)] Corrupted SandboxDirectoryDatabase detected. Attempting to repair.
+[28600:27200:1221/200550.619:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
