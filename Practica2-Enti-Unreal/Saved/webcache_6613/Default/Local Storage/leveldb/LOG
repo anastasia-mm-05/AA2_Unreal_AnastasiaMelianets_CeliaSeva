@@ -1,3 +1,6 @@
-2026/12/26-10:40:56.332 7360 Reusing MANIFEST C:\Users\celia\Downloads\AA2_Unreal_AnastasiaMelianets_CeliaSeva\Practica2-Enti-Unreal\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
-2026/12/26-10:40:56.357 7360 Recovering log #3
-2026/12/26-10:40:56.366 7360 Reusing old log C:\Users\celia\Downloads\AA2_Unreal_AnastasiaMelianets_CeliaSeva\Practica2-Enti-Unreal\Saved\webcache_6613\Default\Local Storage\leveldb/000003.log 
+2026/12/26-20:34:10.885 b874 Reusing MANIFEST C:\Users\celia\Downloads\AA2_Unreal_AnastasiaMelianets_CeliaSeva\Practica2-Enti-Unreal\Saved\webcache_6613\Default\Local Storage\leveldb/MANIFEST-000001
+2026/12/26-20:34:10.889 b874 Recovering log #3
+2026/12/26-20:34:10.890 b874 Reusing old log C:\Users\celia\Downloads\AA2_Unreal_AnastasiaMelianets_CeliaSeva\Practica2-Enti-Unreal\Saved\webcache_6613\Default\Local Storage\leveldb/000003.log 
+2026/12/26-20:37:38.754 a0d4 Level-0 table #5: started
+2026/12/26-20:37:38.772 a0d4 Level-0 table #5: 60489 bytes OK
+2026/12/26-20:37:38.783 a0d4 Delete type=0 #3
